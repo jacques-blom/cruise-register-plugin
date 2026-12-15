@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: "Set up Cruise Register after it's installed: learn where the traveller lives and sails from, show one useful result, and offer price alerts. Use right after Cruise Register is connected, or when someone asks what Cruise Register can do."
+description: "Set up Cruise Register: learn where the traveller lives and sails from, show one useful result, and offer price alerts. Use right after Cruise Register is connected, or when someone asks what Cruise Register can do."
 ---
 
 # Get started with Cruise Register

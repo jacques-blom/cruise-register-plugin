@@ -12,19 +12,13 @@ Travellers in Australia, New Zealand and the UK see the line's own price in A$, 
 - "We're in Cozumel 8am to 5pm. What can we do?"
 - "Watch that cruise and tell me if it drops."
 
-## Install
+## Other assistants
 
-- Claude Code: `/plugin install cruise-register --marketplace jacques-blom/cruise-register-plugin`
-- Gemini CLI: `gemini extensions install https://github.com/jacques-blom/cruise-register-plugin`
-- ChatGPT, Claude, Cursor, VS Code and others: https://www.cruiseregister.com/mcp
+Cruise Register also works in ChatGPT, Claude, Cursor, VS Code and other assistants: see https://www.cruiseregister.com/mcp for each app.
 
 ## Setup
 
 Searching works straight away. To set up price alerts, connect your Cruise Register account when your assistant asks (a sign-in link by email, or Google).
-
-## Use Cruise Register without installing the plugin
-
-Add `https://mcp.cruiseregister.com` to your assistant as a custom MCP server (steps for each app: https://www.cruiseregister.com/mcp). To give your assistant the skills too, copy the folders in `skills/` into its skills.
 
 Booking links go through cruiseregister.com to the booking site. Some of these links are affiliate links that earn us a commission; it doesn't change the price.
 
